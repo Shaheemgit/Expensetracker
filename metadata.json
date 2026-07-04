@@ -1,0 +1,6 @@
+{
+  "name": "Shaheem Finance",
+  "description": "An elegant personal finance tracker featuring dashboard charts, transaction management, budget tracking, and custom category configuration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
